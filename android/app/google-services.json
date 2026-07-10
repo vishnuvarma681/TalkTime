@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "1067592509709",
+    "project_id": "chatapp-9dd6f",
+    "storage_bucket": "chatapp-9dd6f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1067592509709:android:31cc8694fcd58e47176844",
+        "android_client_info": {
+          "package_name": "com.example.talktime"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1067592509709-onbkhlkqlg5n7ke1pikhtj045d0torff.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5AO-PU-VvtMkZryeQ2_DZpe8LkxUTrek"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1067592509709-onbkhlkqlg5n7ke1pikhtj045d0torff.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1067592509709-6kephqdv7gkhp91vsc3jc1tsag40il1c.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.chatapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
