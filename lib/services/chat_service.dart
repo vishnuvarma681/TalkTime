@@ -7,8 +7,8 @@ import '../models/message_model.dart';
 import '../models/user_model.dart';
 
 class ChatService extends ChangeNotifier {
-  static const String httpUrl = "http://10.0.2.2:8080/api";
-  static const String wsUrl = "ws://10.0.2.2:8080/ws";
+  static const String httpUrl = "http://10.0.2.2:8081/api";
+  static const String wsUrl = "ws://10.0.2.2:8081/ws";
 
   final String currentUserId;
   final String token;
