@@ -1,8 +1,12 @@
 TalkTime
+
 A real-time one-to-one messaging application built with Flutter and
 Spring Boot. TalkTime uses Firebase Authentication for user sign-in,
 a Spring Boot backend for authenticated APIs, MySQL for persistent chat
 data, and STOMP over WebSocket for real-time messaging.
+
+TalkTime Demo Video Drive Link :- 
+https://drive.google.com/file/d/11Q1Hor_2hInMn1D3KsCoFMXDQ1f1TgB-/view?usp=drive_link
 
 Features
 - Email and password registration and sign-in.
@@ -24,50 +28,6 @@ Tech Stack
   Persistence               Spring Data JPA, Hibernate
   Database                  MySQL
   Build tools               Maven, Flutter CLI
-
-Repository Structure
-
-  TalkTime/
-├── Backend/
-│   ├── pom.xml
-│   └── src/
-│       └── main/
-│           ├── java/com/chat/backend/
-│           │   ├── config/
-│           │   ├── controller/
-│           │   ├── dto/
-│           │   ├── model/
-│           │   ├── repository/
-│           │   └── security/
-│           └── resources/
-│               └── application.yml
-│
-├── Frontend/
-│   ├── android/
-│   ├── ios/
-│   ├── lib/
-│   │   ├── models/
-│   │   ├── screens/
-│   │   ├── services/
-│   │   ├── main.dart
-│   │   └── theme.dart
-│   └── pubspec.yaml
-│
-└── README.md
-
-Application Flow
-
-Flutter App
-    |
-    | Firebase Authentication
-    | Firebase ID token
-    v
-Spring Boot Backend
-    |
-    | REST API
-    | STOMP / WebSocket
-    v
-MySQL Database
 
 1. A user registers or signs in through Firebase Authentication.
 2. The Flutter app obtains a Firebase ID token.
